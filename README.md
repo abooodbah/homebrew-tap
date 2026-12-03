@@ -1,14 +1,16 @@
 # abooodbah/homebrew-tap
 
 Homebrew casks for the macOS builds of
-[LeanMark](https://github.com/abooodbah/leanmark) and
-[LeanDoc](https://github.com/abooodbah/leandoc).
+[LeanMark](https://github.com/abooodbah/leanmark),
+[LeanDoc](https://github.com/abooodbah/leandoc) and
+[LeanRows](https://github.com/abooodbah/leanrows).
 
 ## Install
 
 ```sh
 brew install --cask abooodbah/tap/leanmark
 brew install --cask abooodbah/tap/leandoc
+brew install --cask abooodbah/tap/leanrows
 ```
 
 Installing by the full name trusts only that cask, which Homebrew 6 and later
@@ -16,8 +18,9 @@ require for casks outside Homebrew's own taps. To install by the short name
 instead, run `brew tap abooodbah/tap` and `brew trust --cask abooodbah/tap/leanmark`
 first.
 
-Both apps need macOS 12 Monterey or later. The download is one universal app
-that runs natively on Apple silicon and Intel Macs.
+LeanMark and LeanDoc need macOS 12 Monterey or later, and LeanRows needs
+macOS 11 Big Sur or later. Each download is one universal app that runs
+natively on Apple silicon and Intel Macs.
 
 ## First launch
 
@@ -30,7 +33,7 @@ app. To allow the one app:
    about the app and click Open Anyway.
 3. Confirm with your password. Later launches open normally.
 
-On macOS 12, the same button is in System Preferences > Security & Privacy >
+On macOS 11 and 12, the same button is in System Preferences > Security & Privacy >
 General. You do not need to turn off Gatekeeper for the whole system, and you
 should not. Environments that only allow notarized apps cannot run these
 previews.
