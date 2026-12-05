@@ -31,7 +31,7 @@ jobs:
         # macos-15 is Apple silicon (macos-14 is no longer offered). macos-15-intel is the Intel runner
         # that replaced macos-13 (retired by GitHub on 2025-12-04).
         os: [macos-15, macos-15-intel]
-        cask: [leanmark, leandoc]
+        cask: [leanmark, leandoc, leanrows]
     steps:
       - uses: actions/checkout@v4
 
