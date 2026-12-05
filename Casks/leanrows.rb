@@ -1,6 +1,6 @@
 cask "leanrows" do
-  version "VERSION"
-  sha256 "SHA256_OF_THE_RELEASE_ZIP"
+  version "0.9.0"
+  sha256 "e03dd8475126441cfccc236735709b159eadae59af43417ea58a29844c9bc912"
 
   url "https://github.com/abooodbah/leanrows/releases/download/v#{version}/LeanRows-v#{version}-macos-universal-preview.zip"
   name "LeanRows"
