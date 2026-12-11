@@ -1,6 +1,6 @@
 cask "leanmark" do
-  version "0.11.0"
-  sha256 "09f5abdb002764aa7a1c969b7f676cf00d45c68c8ebba20bb10726c1cc909b2f"
+  version "0.12.0"
+  sha256 "1e24704442f8561a7174c6b3435212146afc1558832cee875d5c966e73686684"
 
   url "https://github.com/abooodbah/leanmark/releases/download/v#{version}/LeanMark-v#{version}-macos-universal-preview.zip"
   name "LeanMark"
@@ -15,6 +15,7 @@ cask "leanmark" do
   depends_on macos: :monterey
 
   app "LeanMark.app"
+  binary "#{appdir}/LeanMark.app/Contents/Resources/leanmark", target: "leanmark"
 
   zap trash: [
     "~/Library/Caches/io.github.abooodbah.LeanMark",
