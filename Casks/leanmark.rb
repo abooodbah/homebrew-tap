@@ -1,6 +1,6 @@
 cask "leanmark" do
-  version "0.12.0"
-  sha256 "1e24704442f8561a7174c6b3435212146afc1558832cee875d5c966e73686684"
+  version "0.13.0"
+  sha256 "b8ba06861c01c1e5ce5cd9792623797f2c6012c23bd83b6d3d8fc3aa30db0a01"
 
   url "https://github.com/abooodbah/leanmark/releases/download/v#{version}/LeanMark-v#{version}-macos-universal-preview.zip"
   name "LeanMark"
