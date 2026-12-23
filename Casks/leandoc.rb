@@ -1,6 +1,6 @@
 cask "leandoc" do
-  version "0.7.0"
-  sha256 "b6d10d0c542e1f7c0e19fcd6a32ba4093d65fca3f169cc80a0874e096f05ca6c"
+  version "0.7.1"
+  sha256 "e50dbb70d834a7484717670802a7422a8544252fe1177aa52979b5528c7f319e"
 
   url "https://github.com/abooodbah/leandoc/releases/download/v#{version}/LeanDoc-v#{version}-macos-universal-preview.zip"
   name "LeanDoc"
