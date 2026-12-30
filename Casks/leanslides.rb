@@ -1,6 +1,6 @@
 cask "leanslides" do
-  version "0.3.1"
-  sha256 "a8304863a897e9c16f711d15f04f58a54f0eddf4d4b1f208acff05a8821587fc"
+  version "0.4.0"
+  sha256 "5283a7cf088f308afd180d03e9270fd85c4081642938ba8db9bcdd0b49603d95"
 
   url "https://github.com/abooodbah/leanslides/releases/download/v#{version}/LeanSlides-v#{version}-macos-universal-preview.zip"
   name "LeanSlides"
