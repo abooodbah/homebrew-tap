@@ -1,0 +1,34 @@
+name: Follow releases
+
+# Checks every hour for a new release of each app and commits the update.
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: follow-releases
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/update.py
+      - name: Commit what changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "Abdulfatah Bahbouh"
+          git config user.email "60443686+abooodbah@users.noreply.github.com"
+          changed=$(git diff --name-only | xargs -n1 basename | sed 's/\..*//' | paste -sd' ')
+          git commit -am "Update $changed"
+          git push
+          gh workflow run tests.yml
